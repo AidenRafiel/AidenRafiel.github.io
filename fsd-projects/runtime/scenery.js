@@ -22,3 +22,6 @@ const scenery = {
     instances: [{ x: 700, width: 50, height: 150, speedX: 0 }],
   },
 };
+var currentInstance
+building.instances[i]
+currentInstance.x += currentInstance.speedX - currentLevel.speed;
