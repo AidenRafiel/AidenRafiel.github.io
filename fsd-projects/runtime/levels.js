@@ -55,7 +55,6 @@ const LEVELS = [
         y: groundY - 80,
         hp: 0,
       },
-
       { type: "goal", kind: "flag", x: 2250, y: groundY },
     ],
   },
