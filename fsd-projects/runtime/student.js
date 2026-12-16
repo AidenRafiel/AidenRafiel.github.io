@@ -23,7 +23,6 @@ function generateLevel() {
     create(currentObject);
   }
 }
-
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
   if (obj.type === "obstacle") {
