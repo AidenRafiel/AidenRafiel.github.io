@@ -37,6 +37,7 @@ function create(obj) {
     makePlatform(obj);
   }
 }
+
 function filterObjects(type) {
   // TODO 5: Return only the game objects of the specified type
   var matchingObjects = [];
@@ -51,7 +52,7 @@ function moveGameObjects(objectList) {
   // TODO 6: Move all game objects of a single type based on speeds
   for (var i = 0; i < objectList.length; i++) {
     var currentObject = objectList[i];
-    currentObject.x += currentObject.speed - currentLevel.speed;
+    currentObject.x += currentObject.speedX - currentLevel.speed;
   }
 }
 function handleProjectileCollisions() {
@@ -82,7 +83,7 @@ function triggerLevelTransition() {
   currentLevelIndex++;
   gameObjects = [];
 
-  if (currentLevelIndex >= levels.length) {
+  if (currentLevelIndex >= LEVELS.length) {
     player.winConditionMet = true;
   } else {
     currentLevel = levels[currentLevelIndex];
